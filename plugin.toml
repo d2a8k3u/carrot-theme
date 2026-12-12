@@ -1,0 +1,27 @@
+id = "d2a8k3u.carrot"
+name = "Carrot Theme"
+version = "0.1.0"
+description = "Dark, black, light and white themes with a red accent and a high-contrast syntax palette, built on the Islands UI."
+authors = ["David Kulhánek"]
+homepage = "https://github.com/d2a8k3u/carrot-theme"
+license = "MIT"
+change-notes = "0.1.0: first release with Carrot Dark, Carrot Black, Carrot Light and Carrot White."
+categories = ["themes"]
+icon = "icon.svg"
+engines.openidea = "^1.2"
+
+[[contributes.themes]]
+path = "themes/carrot-dark.theme.json"
+editor-scheme = "themes/carrot-dark.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-black.theme.json"
+editor-scheme = "themes/carrot-black.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-light.theme.json"
+editor-scheme = "themes/carrot-light.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-white.theme.json"
+editor-scheme = "themes/carrot-white.scheme.json"

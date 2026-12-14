@@ -1,0 +1,105 @@
+{
+  "name": "carrot-theme",
+  "displayName": "Carrot Theme",
+  "description": "A warm, red-accented theme in thirteen shades: dark, black, light and white, plus dim, high-contrast, red-green and orange-accent versions.",
+  "version": "0.1.0",
+  "publisher": "d2a8k3u",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1c1818",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d2a8k3u/carrot-theme"
+  },
+  "homepage": "https://github.com/d2a8k3u/carrot-theme#readme",
+  "bugs": {
+    "url": "https://github.com/d2a8k3u/carrot-theme/issues"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "light theme",
+    "high contrast",
+    "colorblind",
+    "accessibility",
+    "wcag"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Carrot Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carrot-dark-color-theme.json"
+      },
+      {
+        "label": "Carrot Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carrot-black-color-theme.json"
+      },
+      {
+        "label": "Carrot Light",
+        "uiTheme": "vs",
+        "path": "./themes/carrot-light-color-theme.json"
+      },
+      {
+        "label": "Carrot White",
+        "uiTheme": "vs",
+        "path": "./themes/carrot-white-color-theme.json"
+      },
+      {
+        "label": "Carrot Dark Red-Green",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carrot-dark-red-green-color-theme.json"
+      },
+      {
+        "label": "Carrot Black Red-Green",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carrot-black-red-green-color-theme.json"
+      },
+      {
+        "label": "Carrot Light Red-Green",
+        "uiTheme": "vs",
+        "path": "./themes/carrot-light-red-green-color-theme.json"
+      },
+      {
+        "label": "Carrot White Red-Green",
+        "uiTheme": "vs",
+        "path": "./themes/carrot-white-red-green-color-theme.json"
+      },
+      {
+        "label": "Carrot Dim",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carrot-dim-color-theme.json"
+      },
+      {
+        "label": "Carrot Dark High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/carrot-dark-high-contrast-color-theme.json"
+      },
+      {
+        "label": "Carrot Light High Contrast",
+        "uiTheme": "hc-light",
+        "path": "./themes/carrot-light-high-contrast-color-theme.json"
+      },
+      {
+        "label": "Carrot Dark Orange",
+        "uiTheme": "vs-dark",
+        "path": "./themes/carrot-dark-orange-color-theme.json"
+      },
+      {
+        "label": "Carrot Light Orange",
+        "uiTheme": "vs",
+        "path": "./themes/carrot-light-orange-color-theme.json"
+      }
+    ]
+  }
+}

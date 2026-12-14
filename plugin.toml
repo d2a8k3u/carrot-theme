@@ -1,11 +1,11 @@
 id = "d2a8k3u.carrot"
 name = "Carrot Theme"
-version = "0.2.0"
+version = "0.2.1"
 description = "Dark, black, light and white themes with a red accent and a high-contrast syntax palette, built on the Islands UI, plus dim, high-contrast, red-green and orange-accent versions."
 authors = ["David Kulhánek"]
 homepage = "https://github.com/d2a8k3u/carrot-theme"
 license = "MIT"
-change-notes = "0.2.0: adds Carrot Dim, two High Contrast shades, Red-Green versions of all four shades and two Orange accent shades. Every shade now sets the colours it used to inherit as stock blue."
+change-notes = "0.2.1: error and warning colours meet WCAG AA on selected rows and side panels. 0.2.0: adds Carrot Dim, two High Contrast shades, Red-Green versions of all four shades and two Orange accent shades. Every shade now sets the colours it used to inherit as stock blue."
 categories = ["themes"]
 icon = "icon.svg"
 engines.openidea = "^1.2"

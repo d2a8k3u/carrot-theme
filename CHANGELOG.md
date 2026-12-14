@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.1
+
+### Fixed
+
+- Error and warning colours are slightly lighter in the dark shades and darker in the light shades, so they meet WCAG AA on selected rows and side panels. In the dark Red-Green shades the warning is lighter too, so it stays apart from errors.
+
 ## v0.2.0
 
 ### Added

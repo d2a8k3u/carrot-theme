@@ -1,11 +1,11 @@
 id = "d2a8k3u.carrot"
 name = "Carrot Theme"
-version = "0.1.0"
-description = "Dark, black, light and white themes with a red accent and a high-contrast syntax palette, built on the Islands UI."
+version = "0.2.0"
+description = "Dark, black, light and white themes with a red accent and a high-contrast syntax palette, built on the Islands UI, plus dim, high-contrast, red-green and orange-accent versions."
 authors = ["David Kulhánek"]
 homepage = "https://github.com/d2a8k3u/carrot-theme"
 license = "MIT"
-change-notes = "0.1.0: first release with Carrot Dark, Carrot Black, Carrot Light and Carrot White."
+change-notes = "0.2.0: adds Carrot Dim, two High Contrast shades, Red-Green versions of all four shades and two Orange accent shades. Every shade now sets the colours it used to inherit as stock blue."
 categories = ["themes"]
 icon = "icon.svg"
 engines.openidea = "^1.2"
@@ -25,3 +25,39 @@ editor-scheme = "themes/carrot-light.scheme.json"
 [[contributes.themes]]
 path = "themes/carrot-white.theme.json"
 editor-scheme = "themes/carrot-white.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-dim.theme.json"
+editor-scheme = "themes/carrot-dim.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-dark-high-contrast.theme.json"
+editor-scheme = "themes/carrot-dark-high-contrast.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-light-high-contrast.theme.json"
+editor-scheme = "themes/carrot-light-high-contrast.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-dark-red-green.theme.json"
+editor-scheme = "themes/carrot-dark-red-green.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-black-red-green.theme.json"
+editor-scheme = "themes/carrot-black-red-green.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-light-red-green.theme.json"
+editor-scheme = "themes/carrot-light-red-green.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-white-red-green.theme.json"
+editor-scheme = "themes/carrot-white-red-green.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-dark-orange.theme.json"
+editor-scheme = "themes/carrot-dark-orange.scheme.json"
+
+[[contributes.themes]]
+path = "themes/carrot-light-orange.theme.json"
+editor-scheme = "themes/carrot-light-orange.scheme.json"

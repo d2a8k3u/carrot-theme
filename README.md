@@ -5,11 +5,12 @@
 <h1 align="center">Carrot</h1>
 
 <p align="center">
-  A warm, red-accented theme for <a href="https://github.com/l0ng-ai/openidea">OpenIDEA</a> in thirteen shades: four from pure black to white, plus dim, high-contrast, red-green and orange-accent versions.
+  A warm, red-accented theme for <a href="https://github.com/l0ng-ai/openidea">OpenIDEA</a> and <a href="https://code.visualstudio.com">VS Code</a> in thirteen shades: four from pure black to white, plus dim, high-contrast, red-green and orange-accent versions.
 </p>
 
 <p align="center">
   <a href="https://github.com/l0ng-ai/openidea"><img src="https://img.shields.io/badge/OpenIDEA-plugin-d40000" alt="OpenIDEA plugin"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=d2a8k3u.carrot-theme"><img src="https://img.shields.io/badge/VS_Code-extension-d40000" alt="VS Code extension"></a>
   <a href="#accessibility"><img src="https://img.shields.io/badge/contrast-WCAG_AA-2b5c97" alt="Contrast: WCAG AA"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/d2a8k3u/carrot-theme" alt="License"></a>
 </p>
@@ -73,11 +74,17 @@ Carrot Dark Orange and Carrot Light Orange move the accent to orange: focus, the
 
 ## Install
 
+### OpenIDEA
+
 In OpenIDEA, open **Settings › Plugins › Available**, search for **Carrot Theme** and install it. Then pick a shade in **Settings › Appearance › Theme**.
 
 To install from source instead, download or clone this repository, choose **Install Plugin from Disk…** from the gear icon in **Settings › Plugins** and pick the `carrot-theme` folder.
 
 Like the editor colours but not the UI? Every shade is also a colour scheme in **Settings › Editor › Color Scheme**, so you can use it with any UI theme.
+
+### VS Code
+
+Install **Carrot Theme** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=d2a8k3u.carrot-theme), or from [Open VSX](https://open-vsx.org/extension/d2a8k3u/carrot-theme) in Cursor, VSCodium and other editors built on VS Code. Then run **Preferences: Color Theme** and pick a shade. The High Contrast shades are VS Code high-contrast themes. Screenshots from VS Code are in [vscode/README.md](vscode/README.md).
 
 ## Accessibility
 

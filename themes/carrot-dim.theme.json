@@ -88,7 +88,7 @@
     "--border-feedback-success": "#295935",
     "--bg-feedback-warning": "#382c15",
     "--border-feedback-warning": "#63480d",
-    "--danger": "#fd6e63",
+    "--danger": "#fd7468",
     "--success": "#75d78d",
     "--warning": "#edb333",
     "--info": "#87bafd",
